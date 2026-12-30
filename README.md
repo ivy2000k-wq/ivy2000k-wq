@@ -7,8 +7,8 @@
 | 저장소 | 내용 | 결과 |
 |---|---|---|
 | [korean-public-document-pipeline](https://github.com/ivy2000k-wq/korean-public-document-pipeline) | 금융 당국 문서 수집, 한글 문서 변환, 텍스트 분석 | 보도자료 36,076건 수집, HWP 3.0 7,042개 변환 |
-| [regulation-text-analyzer](https://github.com/ivy2000k-wq/regulation-text-analyzer) | 법령과 정책문서를 단위별로 판정하고 집계하는 프로그램 | API 없이 돌려 볼 수 있는 점검 코드 포함 |
-| [policy-document-collector](https://github.com/ivy2000k-wq/policy-document-collector) | 한국과 호주 정책문서 수집 에이전트 | 1,524건 수집, 놓친 비율까지 측정 |
+| regulation-text-analyzer (비공개) | 법령과 정책문서를 단위별로 판정하고 집계하는 프로그램 | 200쪽 문서 1건을 1,888개 단위로 나누어 판정 |
+| policy-document-collector (비공개) | 한국과 호주 정책문서 수집 에이전트 | 1,524건 수집, 놓친 비율까지 측정 |
 | [document-desktop-tools](https://github.com/ivy2000k-wq/document-desktop-tools) | OCR, 문서 변환, 중복 검사, 데스크톱 위젯 | 도구 10종 |
 
 ## 코드를 공개하지 않은 프로젝트
